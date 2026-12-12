@@ -1,3 +1,3 @@
 ﻿group,group_short,n_cells,n_valid_cells,PCE0_median(%),PCE_norm_last_median(%),PCE_norm_last_min(%),PCE_norm_last_max(%),degr_rate_median(%/h),T80_median(h),n_reach_T80,best_cell,best_norm(%),worst_cell,worst_norm(%),cells
-ZnO/D18:L8/MoOx/Ag,MoOx/Ag,6,6,14.9008,45.68,42.29,46.89,-0.04,50.60,6,C006,46.89,C004,42.29,"C001,C002,C004,C005,C006,C008"
-ZnO/D18:L8/PEDOT-F/Ag,PEDOT-F/Ag,7,7,15.6994,68.49,67.64,76.98,-0.03,358.69,7,C013,76.98,C014,67.64,"C010,C011,C012,C013,C014,C015,C016"
+ZnO/D18:L8/MoOx/Ag,MoOx/Ag,6,6,14.9008,45.62,42.11,46.88,-0.04,50.60,6,C006,46.88,C004,42.11,"C001,C002,C004,C005,C006,C008"
+ZnO/D18:L8/PEDOT-F/Ag,PEDOT-F/Ag,7,7,15.6994,68.31,67.56,77.05,-0.03,358.69,7,C013,77.05,C014,67.56,"C010,C011,C012,C013,C014,C015,C016"
